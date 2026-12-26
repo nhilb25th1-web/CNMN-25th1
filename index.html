@@ -1,0 +1,23 @@
+<!DOCTYPE  html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Phép Cộng Đơn Giản</title>
+</head>
+<body>
+    <h3>Chương trình cộng hai số</h3>
+    <input type="number" id="a" placeholder="Nhập số a">
+    <input type="number" id="b" placeholder="Nhập số b">
+    <br><br>
+    <button onclick="cong()">Cộng</button>
+    <p id="ketqua">Kết quả:</p>
+    <script>
+function cong() { 
+    let a = document.getElementById("a").value;
+    let b = document.getElementById("b").value;
+    let tong = Number(a) + Number(b);
+    document.getElementById("ketqua").innerText = "Kết quả:" + tong;
+}
+    </script>
+</body>
+</html>
